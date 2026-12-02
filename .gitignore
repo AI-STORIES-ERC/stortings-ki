@@ -1,0 +1,20 @@
+# Hemmeligheter - legg aldri API-nøkler i git
+.env
+*key*.txt
+*.key
+.pangram/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Midlertidige filer og sikkerhetskopier som skriptene skriver
+*.tmp
+*.bak
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

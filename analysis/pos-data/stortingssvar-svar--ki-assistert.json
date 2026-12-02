@@ -1,0 +1,110 @@
+{
+  "book": "stortingssvar-svar--KI-assistert",
+  "n_texts": 4,
+  "total_words": 72,
+  "word_class_counts": {
+    "ADJ": 7,
+    "ADP": 20,
+    "ADV": 3,
+    "AUX": 2,
+    "CCONJ": 4,
+    "DET": 1,
+    "NOUN": 20,
+    "NUM": 3,
+    "PROPN": 6,
+    "VERB": 6
+  },
+  "word_frequencies": {
+    "ADJ": {
+      "redusert": 1,
+      "ordinær": 1,
+      "økt": 1,
+      "flere": 1,
+      "nye": 1,
+      "ansatte": 1,
+      "ny": 1
+    },
+    "ADP": {
+      "i": 5,
+      "for": 2,
+      "av": 2,
+      "på": 2,
+      "med": 2,
+      "fra": 1,
+      "til": 1,
+      "utenom": 1,
+      "imot": 1,
+      "gjennom": 1,
+      "ved": 1,
+      "om": 1
+    },
+    "ADV": {
+      "også": 1,
+      "tvert": 1,
+      "fortsatt": 1
+    },
+    "AUX": {
+      "har": 2
+    },
+    "CCONJ": {
+      "og": 3,
+      "samt": 1
+    },
+    "DET": {
+      "en": 1
+    },
+    "NOUN": {
+      "ambulanser": 2,
+      "vedtaket": 1,
+      "driftstid": 1,
+      "overgang": 1,
+      "ambulanse": 1,
+      "perioden": 1,
+      "beredskapen": 1,
+      "bemanning": 1,
+      "innføring": 1,
+      "ambulansestasjoner": 1,
+      "lag": 1,
+      "foretaket": 1,
+      "beredskap": 1,
+      "stasjoner": 1,
+      "bakgrunn": 1,
+      "styrevedtak": 1,
+      "arbeidet": 1,
+      "utviklingsplan": 1,
+      "ambulansetjenesten": 1
+    },
+    "NUM": {
+      "to": 2,
+      "én": 1
+    },
+    "PROPN": {
+      "ulstein": 1,
+      "harøy": 1,
+      "midsund": 1,
+      "geiranger": 1,
+      "finnmarkssykehuset": 1,
+      "hf": 1
+    },
+    "VERB": {
+      "innebærer": 1,
+      "foretaket": 1,
+      "styrket": 1,
+      "fordelt": 1,
+      "har": 1,
+      "startet": 1
+    }
+  },
+  "personal_pronouns": {
+    "first_person_singular": {},
+    "first_person_plural": {},
+    "second_person_singular": {},
+    "second_person_plural": {},
+    "third_person_singular": {},
+    "third_person_plural": {},
+    "reflexive": {},
+    "indefinite": {}
+  },
+  "corpus": "stortingssvar-svar",
+  "group": "KI-assistert"
+}

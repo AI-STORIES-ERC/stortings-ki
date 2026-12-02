@@ -1,0 +1,8 @@
+# Nedlasting (fetch_stortinget.py) og Pangram (check_pangram.py) bruker bare
+# Pythons standardbibliotek. Analysetrinnene trenger:
+spacy
+wordcloud
+matplotlib
+
+# Etter installasjonen laster du ned den norske modellen:
+#   python -m spacy download nb_core_news_sm
