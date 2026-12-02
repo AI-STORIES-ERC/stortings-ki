@@ -1,5 +1,7 @@
 # stortings-KI
 
+NB: Kode og teksten i denne README-filen er generert ved hjelp av Claude og er per 2.12.2026 ikke grundig kontrollert for feil. -Jill
+
 Skriftlige spørsmål og svar fra Stortinget, sendt gjennom en detektor for
 KI-tekst, med verktøy for å laste ned nytt materiale, klassifisere det og
 sammenligne menneskeskrevne og KI-skrevne tekstbiter.
